@@ -1,6 +1,6 @@
 # Cybersecurity & IT Operations Portfolio
 
-Hands-on technical labs, scripts, and security documentation covering foundational security frameworks, network defense, Linux/SQL administration, SIEM alert triage, and Python automation.
+> I am an IT and cybersecurity professional transitioning a background in high-compliance technical operations and hardware diagnostics into security operations and risk management. Driven by a commitment to protecting people and critical data from preventable threats, I bring a methodical, safety-first mindset to identifying vulnerabilities, analyzing security logs, and maintaining strict compliance standards. Backed by the Google IT Support and Google Cybersecurity Certificates, I am eager to help remote-first organizations strengthen their security posture through precise documentation, proactive threat detection, and reliable technical execution.
 
 ## Certifications & Technical Stack
 * **Certifications:** 
